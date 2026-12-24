@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; --page: #f8f5ed; --ink: #151515; --quiet: #68655e; --line: #15151529 }
+@media (prefers-color-scheme: dark) { :root { --page: #151515; --ink: #f8f5ed; --quiet: #a9a59c; --line: #f8f5ed29 } }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.55 -apple-system, system-ui, sans-serif }
+main { max-width: 38rem; margin: 0 auto; padding: 4rem 1.6rem 5rem }
+h1 { font: 400 2.6rem/1.12 Baskerville, "Libre Baskerville", Georgia, serif; margin: 0 0 1rem; text-wrap: balance }
+h2 { font-size: 1.05rem; margin: 2.2rem 0 .35rem }
+p { margin: 0 0 .8rem; text-wrap: pretty }
+.quiet, h2 + p { color: var(--quiet) }
+a { color: inherit; text-underline-offset: .18em }
+img { width: 76px; border-radius: 17px; display: block; margin-bottom: 2rem }
+nav { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.1rem; display: flex; flex-wrap: wrap; gap: 1.4rem }
